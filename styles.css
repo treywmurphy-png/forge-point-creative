@@ -69,3 +69,7 @@ footer p{margin:0}
  .steps span{margin-bottom:10px}
  .samples{grid-template-columns:repeat(4,1fr)}
 }
+.clinks{display:flex;flex-direction:column;gap:10px}
+.clinks .btn.ghost{border-color:#4a4f58}
+.clinks .email{font-size:15px;word-break:break-all}
+@media(min-width:760px){.clinks{flex-direction:row;flex-wrap:wrap}.clinks .btn{display:inline-block}}
